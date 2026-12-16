@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.0.1](https://github.com/agilecustoms/terraform-github-repo/compare/v2.0.0...v2.0.1) (2026-12-16)
+
+### Dependencies update
+
+* release with GitHub App instead of PAT GH_PUBLIC_RELEASES_TOKEN ([23daca9](https://github.com/agilecustoms/terraform-github-repo/commit/23daca985556a013a9348b01470a07c6be0627eb))
+
+### Documentation
+
+* AGENTS.md sections in rule 003 order [skip ci] ([91e50fd](https://github.com/agilecustoms/terraform-github-repo/commit/91e50fd005bd061c4777edd2060d46c33359b7d1))
+* placeholders rule moved to code-standards [skip ci] ([e3fd243](https://github.com/agilecustoms/terraform-github-repo/commit/e3fd2437d9601814895659dcf2f857d0c2d0037e))
+
+
 ## [2.0.0](https://github.com/agilecustoms/terraform-github-repo/compare/v1.2.8...v2.0.0) (2026-11-27)
 
 ### ⚠ BREAKING CHANGES
