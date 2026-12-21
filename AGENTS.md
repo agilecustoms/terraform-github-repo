@@ -20,7 +20,7 @@ Repos it creates are ready for releases with GH Action *release*: `release` envi
 
 ## Development
 
-`make lint test-tf-validate test-tf`, all targets are in [Makefile](Makefile).
+`make lint-tf test-tf-validate test-tf`, all targets are in [Makefile](Makefile).
 `test-tf` runs `terraform test` (`tests/repo.tftest.hcl`) with a mocked `github` provider
 
 ## Release procedure
